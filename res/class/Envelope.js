@@ -209,6 +209,10 @@ class Envelope {
         if (tf === "ease_out") return easeOut;
         if (tf === "ease_in_out") return easeInOut;
 
+        if (tf === "ease-in") return easeIn;
+        if (tf === "ease-out") return easeOut;
+        if (tf === "ease-in-out") return easeInOut;
+
         const m = tf.match(/cubic-bezier\(([^)]+)\)/);
         if (m) {
             const [x1, y1, x2, y2] = m[1]
